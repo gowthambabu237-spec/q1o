@@ -1,0 +1,93 @@
+JAVA LAB V6.3 — FULLSCREEN EDITOR
+================================
+No build step, dependencies, API key or external model.
+
+LOCAL USE:
+Extract the ZIP and double-click index.html to use entirely offline.
+Java and Eclipse are required only if you want to execute the Java programs.
+
+NETLIFY:
+1. Extract the ZIP into a folder.
+2. Open https://app.netlify.com/drop and sign in if needed.
+3. Drag the extracted folder containing index.html into the drop zone.
+4. Open the generated netlify.app URL.
+No build command is needed. netlify.toml sets the publish folder to root.
+
+VERCEL:
+1. Extract all files and commit them to the root of a new Git repository.
+2. In Vercel, import the repository as a new project.
+3. Select the Other framework preset; leave the build command empty
+   (override build command if needed), and choose "." for output directory.
+4. Deploy, then open the generated URL.
+vercel.json includes basic static hosting configuration.
+
+GITHUB PAGES:
+1. Extract the files, including .nojekyll, into a repository root.
+2. Enable GitHub Pages in repository Settings > Pages.
+3. Select Deploy from a branch, main and /(root), then Save.
+4. Open the generated Pages address once published.
+
+USE:
+The editor opens blank. All Java Lab commands are grouped under View.
+The original desktop-inspired title bar has three in-page controls:
+- Minimize: hides the editor and preserves the document and study state.
+  Press Restore editor in the page to return.
+- Maximize/restore: switches between full-page and centered window sizes.
+- Close: confirms saving or discarding text, then closes the in-page editor.
+  Press Open editor for a blank document.
+These are web-app controls; they do not minimize or close the OS/browser
+window. Use your browser/OS controls for that.
+Choose View > Full screen to hide browser chrome where supported;
+choose Exit full screen or press Esc. If unsupported, try the browser
+full-screen command (F11 on many desktop browsers).
+Choose View > Download offline editor to save one complete HTML file.
+Open that downloaded file directly in a browser; no connection needed.
+Type or paste a question in the plain editor; press Ctrl+Enter (on Mac
+Cmd+Enter also works), or select View > Get answer.
+NEW: LINE-BY-LINE STUDY MODE
+1. Enter P - followed by a question number or supported question.
+   Example: P - 2
+2. Press Ctrl+Enter (Cmd+Enter on Mac). The first line of code appears.
+3. Press Enter once for each additional line. Blank source lines count,
+   and indentation is preserved. Holding Enter does not skip lines.
+4. For programs that have multiple source files, select the next file
+   under View > Program file to reveal that file from its first line.
+5. After the final line, use Esc to return to editing, or select another
+   file. View > Show full answer will display the complete normal answer.
+6. Questions without P - work exactly as in V6.1.
+
+View > Copy algorithm copies only the numbered steps.
+View > Copy exam record copies Aim, Algorithm, Program, Sample Input,
+Expected Output and Expected Result.
+View > Copy code selects/copies the current source file.
+View > Guided steps displays beginner-level instructions.
+Choose the 25 original questions or known variations inside View.
+All-Algorithms.txt is also included for revision and printing.
+
+OFFLINE: The single index.html is self-contained and works locally without
+network access. When hosted via HTTPS, sw.js caches the app shell after a
+successful first load and service worker installation. Offline revisit
+depends on browser cache retention and service worker support. Save the
+local HTML file for more reliable offline access.
+
+LIMITATIONS:
+A local rule-based matcher, NOT a trained neural LLM.
+25 original programs, 28 stored variations, and the full complex student
+marks variation are included. Parameterized subject counts, number sums,
+student passing mark and sort order are supported. Unknown combinations
+are rejected instead of silently returning unrelated code.
+The example outputs must be checked against actual execution. Use this
+study material only where permitted by your institution.
+
+VALIDATION:
+All 53 stored algorithms, complex student marks algorithm and dynamic
+parameters checked. Web engine tests passed for 25 originals, 25 known
+alternative phrasings, 28 stored variations and 14 unsupported prompts.
+Web-generated student marks code compiled and ran with the expected
+sample results. V6.2 line-by-line mode passed simulated tests across 54 question records,
+72 source files and 1,859 source lines, including exact whitespace,
+multi-file selection, normal answers and offline download bytes.
+V6.3 in-page window controls passed simulated minimize/restore, maximize,
+close/cancel, save/discard, reopen and study-state preservation tests.
+Actual browser rendering, browser fullscreen behavior, hosted deployment,
+and service-worker offline revisits were not verified in this environment.

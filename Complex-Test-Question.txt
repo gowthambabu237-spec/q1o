@@ -1,0 +1,12 @@
+Write a Java program to manage the examination marks of N students using arrays.
+
+The program should:
+1. Accept student names and marks from the user.
+2. Calculate the class average.
+3. Identify the highest and lowest scoring students.
+4. Sort students in descending order of marks, preserving their corresponding names.
+5. Search for a student by name and display their marks.
+6. Display the number of students who passed and failed, considering 50 as the passing mark.
+7. Handle invalid marks outside the range of 0 to 100.
+
+Implement a menu-driven interface using a switch statement, allowing the user to perform these operations repeatedly until they choose to exit.
